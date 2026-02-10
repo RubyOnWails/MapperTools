@@ -1,0 +1,38 @@
+{
+  "id": "demo",
+  "name": "WW2 Frontlines Every Month",
+  "fps": 30,
+  "resolution": "1080p",
+  "frames": [
+    {
+      "id": "f1",
+      "date": "1939-09-01",
+      "state": {
+        "controls": {"europe": "axis", "asia": "japan"},
+        "frontlines": [],
+        "arrows": [{"id": "a1", "from": [500, 170], "to": [630, 190], "color": "#f59e0b", "label": "Blitzkrieg"}],
+        "labels": [{"id": "l1", "text": "Invasion of Poland", "at": [515, 70]}]
+      }
+    },
+    {
+      "id": "f2",
+      "date": "1941-12-07",
+      "state": {
+        "controls": {"europe": "axis", "asia": "japan", "north-america": "allies", "south-america": "allies"},
+        "frontlines": [],
+        "arrows": [{"id": "a2", "from": [835, 220], "to": [900, 350], "color": "#f59e0b", "label": "Pacific"}],
+        "labels": [{"id": "l2", "text": "Pearl Harbor", "at": [830, 205]}]
+      }
+    },
+    {
+      "id": "f3",
+      "date": "1945-05-08",
+      "state": {
+        "controls": {"europe": "allies", "africa": "allies", "asia": "ussr"},
+        "frontlines": [],
+        "arrows": [],
+        "labels": [{"id": "l3", "text": "Victory in Europe", "at": [450, 75]}]
+      }
+    }
+  ]
+}
