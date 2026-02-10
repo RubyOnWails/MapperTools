@@ -1,0 +1,18 @@
+:root { color-scheme: dark; font-family: Inter, system-ui, sans-serif; }
+body { margin: 0; background: #020617; color: #e2e8f0; }
+button { background: #1e293b; color: #e2e8f0; border: 1px solid #334155; border-radius: 6px; padding: 8px 10px; cursor: pointer; }
+button.active { border-color: #f59e0b; }
+.layout { display: grid; grid-template-columns: 280px 1fr; min-height: 100vh; }
+.tool-panel { border-right: 1px solid #1e293b; padding: 14px; display: flex; flex-direction: column; gap: 14px; }
+.tool-panel .section { display: flex; flex-direction: column; gap: 8px; }
+.tool-panel .row { flex-direction: row; }
+.swatch { display: inline-block; width: 14px; height: 14px; border-radius: 2px; margin-right: 6px; }
+.export { background: #0284c7; }
+.editor { display: flex; flex-direction: column; gap: 8px; padding: 10px; }
+.editor header { display: flex; gap: 20px; align-items: baseline; }
+.map-svg { width: 100%; height: calc(100vh - 220px); border: 1px solid #1e293b; border-radius: 8px; }
+.timeline-panel { border: 1px solid #1e293b; border-radius: 8px; padding: 8px; display: flex; flex-direction: column; gap: 8px; }
+.timeline-controls { display: flex; gap: 8px; align-items: center; }
+.timeline-strip { display: flex; gap: 8px; overflow-x: auto; }
+.frame { min-width: 130px; }
+.frame.active { background: #2563eb; }
